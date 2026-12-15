@@ -133,7 +133,7 @@ AI_Employee/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/M-Rayasat/AI_Employee
+git clone https://github.com/MuhammadRayasat/AI_Employee
 cd AI_Employee
 ```
 
@@ -462,9 +462,9 @@ Contributions welcome! Please read CONTRIBUTING.md for guidelines.
 
 <div align="center">
 
-**Created by [Muhammad Rayasat](https://pk.linkedin.com/in/m-rayasat)**
+**Created by [Muhammad Rayasat](https://pk.linkedin.com/in/MuhammadRayasat)**
 
-[![GitHub](https://img.shields.io/badge/GitHub-M--Rayasat-181717?style=flat-square&logo=github)](https://github.com/M-Rayasat)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Rayasat-0A66C2?style=flat-square&logo=linkedin)](https://pk.linkedin.com/in/m-rayasat)
+[![GitHub](https://img.shields.io/badge/GitHub-MuhammadRayasat-181717?style=flat-square&logo=github)](https://github.com/MuhammadRayasat)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Rayasat-0A66C2?style=flat-square&logo=linkedin)](https://pk.linkedin.com/in/MuhammadRayasat)
 
 </div>
