@@ -19,3 +19,12 @@ mcp_servers/*/node_modules/
 # Logs
 *.log
 watcher.log
+
+# Credential files
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+*.key
+*.pem
+secrets.*
